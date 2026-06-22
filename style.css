@@ -357,10 +357,16 @@ p, li, th, td {
 }
 
 .quotation-table td {
-    padding: 1.5rem 1.5rem;
+    padding: 1.5rem 1.5rem 1.8rem;
     border-bottom: 1px solid var(--border-color);
     vertical-align: middle;
     transition: background-color 0.3s ease;
+}
+
+@supports (text-box-trim: trim-both) or (text-box: trim-both cap alphabetic) {
+    .quotation-table td {
+        padding: 1.6rem 1.5rem;
+    }
 }
 
 .quotation-table th:first-child,
@@ -372,17 +378,27 @@ p, li, th, td {
     background-color: rgba(246, 241, 234, 0.4);
 }
 
-.quotation-table strong {
+.quotation-table td strong {
+    display: block;
     font-family: var(--font-serif);
     font-size: 1.15rem;
     font-weight: 400;
     color: var(--text-primary);
+    line-height: 1.2;
+    margin-bottom: 0.4rem;
+    text-box: trim-both cap alphabetic;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .table-item-desc {
     font-size: 0.8rem;
     color: var(--text-secondary);
-    margin-top: 0.3rem;
+    line-height: 1.5;
+    margin: 0;
+    text-box: trim-both cap alphabetic;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .text-right {
@@ -645,7 +661,13 @@ p, li, th, td {
     }
 
     .quotation-table td {
-        padding: 1rem 0.4rem;
+        padding: 1rem 0.4rem 1.2rem;
+    }
+
+    @supports (text-box-trim: trim-both) or (text-box: trim-both cap alphabetic) {
+        .quotation-table td {
+            padding: 1.1rem 0.4rem;
+        }
     }
 
     .quotation-table th:first-child,
