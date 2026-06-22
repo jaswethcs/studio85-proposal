@@ -363,6 +363,11 @@ p, li, th, td {
     transition: background-color 0.3s ease;
 }
 
+.quotation-table th:first-child,
+.quotation-table td:first-child {
+    padding-right: 4rem;
+}
+
 .quotation-table tr:hover td {
     background-color: rgba(246, 241, 234, 0.4);
 }
@@ -641,6 +646,11 @@ p, li, th, td {
 
     .quotation-table td {
         padding: 1rem 0.4rem;
+    }
+
+    .quotation-table th:first-child,
+    .quotation-table td:first-child {
+        padding-right: 1.5rem;
     }
 
     .quotation-table strong {
